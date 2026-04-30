@@ -1,0 +1,21 @@
+{% extends 'layouts/layout.html' %}
+
+
+{% block title %}
+    {{title}}
+{% endblock title %}
+
+{% block content %}
+    <h1>{{title}}</h1>
+    
+    <form method="post" actions="">
+    
+        {% csrf_token %}
+
+        {{register_form.as_p}}
+
+        <input type="submit" value="Registrarse" />
+    
+    </form>
+
+{% endblock content %}

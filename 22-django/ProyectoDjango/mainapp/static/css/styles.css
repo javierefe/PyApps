@@ -1,0 +1,300 @@
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif, Arial, Helvetica;
+    text-decoration: none;
+}
+
+p, h2, h3, ul{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+ul, ol{
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.clearfix{
+    clear: both;
+    float: none;
+}
+
+body{
+    background-color: #f2f2f2;
+}
+
+header{
+    width: 1212px;
+    height: 140px;
+    background-color: #23282b;
+    margin: 0 auto;
+}
+
+#logotipo img{
+    display: block;
+    width: 60px;
+    float: left;
+    margin-top: 20px;
+}
+
+#logotipo{
+    width: 35%;
+    height: 130px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+#logotipo h1{
+    display: block;
+    float: left;
+    margin-top: 35px;
+    margin-left: 20px;
+    letter-spacing: 2px;
+    font-weight: 100;
+    color:#2ba977;
+}
+
+nav{
+    width: 1210px;
+    height: 40px;
+    margin: 0 auto;
+    background-color: #1b1e1f;
+    border: 1px solid #333333;
+    box-shadow: 0px 22px 22px gray;
+    font-size: 15px;
+    
+}
+
+nav > ul{
+    list-style: none;
+    text-decoration: none;
+}
+nav > ul > li{
+    line-height: 27px;
+    float: left;
+
+}
+nav > ul > li > a{
+    display: block;
+    padding-left: 20px;
+    padding-right: 15px;
+    color: #d1d4d6;
+}
+nav > ul > li > a:hover{
+    background:#2ba977;
+    box-shadow: 0px 0px 5px black inset;
+    color: white;
+    transition: all 300ms;
+}
+
+nav > ul > li> ul{
+    display: none;
+    position: absolute;
+    color: white;
+    text-align: left;
+    width: 160px;
+    box-shadow: 0px 2px 2px gray;
+}
+
+nav > ul > li:hover > ul{
+    display: block;
+    color: white;
+    margin: 0px;
+    list-style: none;
+}
+nav > ul > li:hover > ul > li{
+    background: #f2f1f0;
+    border-bottom: 1px solid #d6d6d6;
+    padding: 8px;
+    line-height: 25px;
+    font-size: 13px;
+    transition: all 300ms;
+}
+nav > ul > li:hover > ul > li a{
+    color: #666666;
+    transition: all 300ms;
+}
+nav > ul > li:hover > ul > li:hover{
+    background: #2ba977;
+}
+nav > ul > li:hover > ul > li:hover a{
+    display: block;
+    color: white;
+}
+
+
+#content{
+    /*width: 1212px;*/
+    min-height: 930px;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    margin-top: 40px;
+}
+.box{
+    background: white;
+    width:77%;
+    min-height: 930px;
+    padding:20px ;
+    border: 1px solid #d1d4d6;
+    margin: 0 auto;
+}
+.box .image{
+    width: 45%;
+    float: left;
+    margin-right: 40px;
+
+}
+.box .image img{
+    width: 100%;
+    
+}
+.box a{
+    color: #444444;
+    transition: all 300ms;
+}
+.box a:hover{
+    
+    color: #2ba977;
+}
+
+.box form{
+    width: 40%;
+
+}
+
+.box form input,
+.box form label{
+    display: block;
+    padding: 5px;
+    padding-left: 0px;
+}
+
+.box form input[type="text"],
+.box form textarea{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.box form input[type="text"],
+.box form textarea,
+.box form select{
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.box form select{
+    width: 10%;
+    padding: 5px;
+}
+.box form input[type="submit"],
+.box form input[type="button"],
+.box form button{
+    padding: 10px;
+    margin-top: 5px;
+    background: #2ba977;
+    border: 1px solid black;
+    color: white;
+    transition: 300ms all;
+}
+
+.rojo{
+    color: red;
+    box-shadow: 0px, 0px, 4px, black;
+}
+
+.message,
+.alert-success,
+.alert{
+    padding: 20px;
+    background: #1f7e58;
+    color: white;
+    text-align: center;
+    margin-bottom: auto;
+}
+.alert-warning{
+    padding: 20px;
+    background: #972824;
+    color: white;
+    text-align: center;
+    margin-bottom: auto;
+}
+
+.box form input[type="submit"]:hover,
+.box form input[type="button"]:hover,
+.box form button{
+    cursor: pointer;
+    background: #1a7c55;
+    
+}
+
+
+
+.title{
+    color: #444444;
+    letter-spacing: 1px;
+    font-size: 30px;
+}
+
+.article-item{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    clear: both;
+}
+
+.article-item .image{
+    width: 200px;
+    height: 200px;
+    float: left;
+    overflow: hidden;
+}
+
+.article-item .image img{
+    height: 200px;
+}
+
+.article-item .data{
+    float: left;
+    padding: 15px;
+    padding-top: 0px;
+}
+
+.article-item h2{
+    display: block;
+    font-size: 25px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.article-item spam.date{
+    display: block;
+    font-size: 15px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.btn{
+    display: block;
+    padding: 10px;
+    background: red;
+    color: white;
+    border: 1px solid black;
+    margin-top: 15px;
+    width: 100px;
+    text-align: center;
+}
+
+footer{
+    width: 1212px;
+    background-color: #1b1e1f;
+    border: 1px solid #333333;
+    color: #d1d4d6;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    box-shadow: 0px 0px 20px grey;
+}
